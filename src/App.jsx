@@ -3,9 +3,12 @@ import SphereAnimation from "./SphereAnimation";
 import "./App.css";
 import { motion } from "framer-motion";
 
-import { FiLayout, FiEye } from "react-icons/fi";
+import { FiEye } from "react-icons/fi";
+import { VscVscode } from "react-icons/vsc";
 import { FaReact, FaJs, FaGitAlt, FaPaperPlane } from "react-icons/fa";
-import { SiTypescript, SiCss3, SiTestinglibrary } from "react-icons/si";
+import { SiCss3 } from "react-icons/si";
+import { SiPostman } from "react-icons/si";
+import { FaHtml5 } from "react-icons/fa";
 import { TbApi } from "react-icons/tb";
 import Contact from "./Contact";
 import Footer from "./Footer";
@@ -23,7 +26,8 @@ function App() {
       description:
         "A full-featured online store with cart functionality, product filtering, and secure checkout.",
       tags: ["Html", "CSS", "Javascript"],
-      imageUrl: "/src/Images/jsPortfolio.png",
+      // imageUrl: "/src/Images/jsPortfolio.png",
+      imageUrl: "/src/Images/jsPortfolio1.png",
     },
     {
       id: 2,
@@ -55,8 +59,8 @@ function App() {
       skills: [
         { name: "React", icon: <FaReact />, color: "#61DAFB" },
         { name: "JavaScript", icon: <FaJs />, color: "#F7DF1E" },
-        { name: "TypeScript", icon: <SiTypescript />, color: "#3178C6" },
-        { name: "CSS/SCSS", icon: <SiCss3 />, color: "#2965F1" },
+        { name: "HTML5", icon: <FaHtml5 />, color: "#E34F26" },
+          { name: "CSS/SCSS", icon: <SiCss3 />, color: "#2965F1" },
       ],
     },
     {
@@ -64,8 +68,8 @@ function App() {
       skills: [
         { name: "Git", icon: <FaGitAlt />, color: "#F05032" },
         { name: "RESTful APIs", icon: <TbApi />, color: "#6DB33F" },
-        { name: "Responsive Design", icon: <FiLayout />, color: "#43B1E5" },
-        { name: "Testing", icon: <SiTestinglibrary />, color: "#E535AB" },
+        { name: "VS Code", icon: <VscVscode />, color: "#43B1E5" },
+        { name: "Postman", icon: <SiPostman />, color: "#E535AB" },
       ],
     },
   ];
@@ -147,14 +151,14 @@ function App() {
           <h1>
             Hi, I'm{" "}
             <span className="highlight-box">
-              <span className="highlight-word">Nikhil</span>{" "}
-              <span className="highlight-word">Kumar</span>{" "}
-              <span className="highlight-word">Sharma</span>
+              <span className="highlight-word">Vinita</span>{" "}
+              <span className="highlight-word">Chouhan</span>{" "}
+              {/* <span className="highlight-word"></span> */}
             </span>
           </h1>
           <h2>
             <TypingText
-              phrases={["Web Developer", "UI Designer", "React Developer"]}
+              phrases={["Web Developer", "Mern Stack Developer", "React Developer"]}
             />
           </h2>
           <p>I build modern, responsive web applications with React</p>

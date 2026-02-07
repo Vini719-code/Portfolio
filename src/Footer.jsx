@@ -13,7 +13,7 @@ const Footer = () => {
           transition={{ duration: 0.6 }}
         >
           <div className="footer-logo">
-            <span>Nikhil Kumar Sharma</span>
+            <span>Vinita Chouhan</span>
           </div>
 
           <div className="footer-social">

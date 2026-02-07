@@ -246,7 +246,7 @@ section {
   
 }
 
-/* Gradient for "Nikhil" */
+/* Gradient for "Vinita" */
 .highlight-word:nth-child(1)::before {
   background: linear-gradient(
     to right,
@@ -264,7 +264,7 @@ section {
   );
 }
 
-/* Gradient for "Sharma" */
+/* Gradient for "chouhan" */
 .highlight-word:nth-child(3)::before {
   background: linear-gradient(
     to right,

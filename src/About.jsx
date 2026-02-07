@@ -115,10 +115,12 @@ const AboutMe = () => {
               <div className="aboutme-skills-grid">
                 {[
                   { skill: "React.js Architecture", level: 90 },
-                  { skill: "UI/UX Implementation", level: 85 },
+                  // { skill: "UI/UX Implementation", level: 85 },
                   { skill: "Responsive Design", level: 95 },
-                  { skill: "Agile Development", level: 80 },
-                  { skill: "Cloud Deployment", level: 75 },
+                  { skill: "MVC Architecture", level: 75 },
+
+                  // { skill: "Agile Development", level: 80 },
+                  // { skill: "Cloud Deployment", level: 75 },
                 ].map((item, index) => (
                   <div
                     key={index}
@@ -154,12 +156,14 @@ const AboutMe = () => {
                   {[
                     "React",
                     "JavaScript",
-                    "TypeScript",
+                    // "TypeScript",
                     "HTML5/CSS3",
                     "Tailwind CSS",
                     "Git",
                     "Node.js",
-                    "Next.js",
+                    "Express.js",
+                    "MongoDB"
+                    // "Next.js",
                   ].map((tag, index) => (
                     <span
                       key={index}
@@ -203,13 +207,13 @@ const AboutMe = () => {
                     <div className="aboutme-education-header">
                       <div>
                         <h4 className="aboutme-degree">
-                          Bachelor of Computer Applications
+                          Bachelor of Technology
                         </h4>
                         <p className="aboutme-institution">
-                          Medi-caps University, Indore, MP
+                          Rajiv Gandhi Prodyogiki university, MP
                         </p>
                       </div>
-                      <span className="aboutme-year-badge">2020-2023</span>
+                      <span className="aboutme-year-badge">2022-2026</span>
                     </div>
                     <p className="aboutme-education-description">
                       Specialized in Web Technologies and Application
@@ -232,7 +236,7 @@ const AboutMe = () => {
                     }`}
                   ></div>
 
-                  <div className="aboutme-timeline-content">
+                  {/* <div className="aboutme-timeline-content">
                     <div className="aboutme-education-header">
                       <div>
                         <h4 className="aboutme-degree">
@@ -248,7 +252,7 @@ const AboutMe = () => {
                       Continuously enhancing skills through certifications in
                       React, JavaScript, and modern web development practices.
                     </p>
-                  </div>
+                  </div> */}
                 </div>
               </div>
             </div>
